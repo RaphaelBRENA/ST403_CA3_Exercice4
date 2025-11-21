@@ -62,3 +62,12 @@ beta_se <- std_errors[1:4]
 
 names(beta_se) <- c("Intercept", "disp", "hp", "wt")
 beta_se
+
+# Exercice 4
+
+fit_lm <- lm(y ~ x1 + x2 + x3, data = df)
+beta_hat_lm <- coef(fit_lm)
+beta_hat_lm
+sigma_hat_lm <- sigma(fit_lm)
+sigma_hat_lm
+
